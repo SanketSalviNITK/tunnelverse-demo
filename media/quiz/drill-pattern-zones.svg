@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Unlabelled horseshoe tunnel drill-and-blast face pattern diagram">
+  <defs>
+    <radialGradient id="faceLight" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="65%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </radialGradient>
+    <pattern id="gridLines" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#334155" stroke-width="1" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Dark rock surround -->
+  <rect width="1600" height="900" fill="#0b111b"/>
+  <rect width="1600" height="900" fill="url(#gridLines)"/>
+
+  <!-- Survey laser crosshair axes -->
+  <line x1="800" y1="40" x2="800" y2="860" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="12 10" opacity="0.35"/>
+  <line x1="180" y1="485" x2="1420" y2="485" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="12 10" opacity="0.35"/>
+
+  <!-- Excavated horseshoe rock face -->
+  <path d="M350,760 L330,485 C322,225 520,105 800,105 C1080,105 1278,225 1270,485 L1250,760 Z"
+        fill="url(#faceLight)" stroke="#64748b" stroke-width="6"/>
+
+  <!-- Subtle rock fracture texture on face -->
+  <g stroke="#475569" stroke-width="2" fill="none" opacity="0.35">
+    <path d="M400,320 L580,260 L760,295 L1030,240 L1210,330"/>
+    <path d="M345,515 L520,545 L710,490 L980,535 L1255,495"/>
+    <path d="M440,680 L690,640 L940,670 L1180,625"/>
+  </g>
+
+  <!-- 1. PERIMETER / CONTOUR HOLES (Cyan, closely spaced along arch & walls) -->
+  <g fill="#22d3ee" stroke="#083344" stroke-width="3">
+    <circle cx="352" cy="680" r="10"/>
+    <circle cx="348" cy="595" r="10"/>
+    <circle cx="348" cy="505" r="10"/>
+    <circle cx="356" cy="418" r="10"/>
+    <circle cx="378" cy="336" r="10"/>
+    <circle cx="418" cy="264" r="10"/>
+    <circle cx="476" cy="204" r="10"/>
+    <circle cx="548" cy="162" r="10"/>
+    <circle cx="628" cy="134" r="10"/>
+    <circle cx="714" cy="120" r="10"/>
+    <circle cx="800" cy="116" r="10"/>
+    <circle cx="886" cy="120" r="10"/>
+    <circle cx="972" cy="134" r="10"/>
+    <circle cx="1052" cy="162" r="10"/>
+    <circle cx="1124" cy="204" r="10"/>
+    <circle cx="1182" cy="264" r="10"/>
+    <circle cx="1222" cy="336" r="10"/>
+    <circle cx="1244" cy="418" r="10"/>
+    <circle cx="1252" cy="505" r="10"/>
+    <circle cx="1252" cy="595" r="10"/>
+    <circle cx="1248" cy="680" r="10"/>
+  </g>
+  <!-- Dashed smooth-blasting contour curve -->
+  <path d="M352,680 L348,505 C348,255 535,116 800,116 C1065,116 1252,255 1252,505 L1248,680"
+        fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="8 8" opacity="0.5"/>
+
+  <!-- 2. HELPER / EASER RING (Violet / Indigo outer-middle ring) -->
+  <g fill="#a78bfa" stroke="#2e1065" stroke-width="3">
+    <circle cx="430" cy="640" r="11"/>
+    <circle cx="428" cy="530" r="11"/>
+    <circle cx="445" cy="422" r="11"/>
+    <circle cx="490" cy="322" r="11"/>
+    <circle cx="568" cy="248" r="11"/>
+    <circle cx="676" cy="205" r="11"/>
+    <circle cx="800" cy="192" r="11"/>
+    <circle cx="924" cy="205" r="11"/>
+    <circle cx="1032" cy="248" r="11"/>
+    <circle cx="1110" cy="322" r="11"/>
+    <circle cx="1155" cy="422" r="11"/>
+    <circle cx="1172" cy="530" r="11"/>
+    <circle cx="1170" cy="640" r="11"/>
+  </g>
+
+  <!-- 3. PRODUCTION / STOPING HOLES (Amber / Orange inner body rings) -->
+  <g fill="#f59e0b" stroke="#451a03" stroke-width="3">
+    <circle cx="535" cy="620" r="12"/>
+    <circle cx="535" cy="510" r="12"/>
+    <circle cx="555" cy="405" r="12"/>
+    <circle cx="615" cy="322" r="12"/>
+    <circle cx="705" cy="285" r="12"/>
+    <circle cx="800" cy="278" r="12"/>
+    <circle cx="895" cy="285" r="12"/>
+    <circle cx="985" cy="322" r="12"/>
+    <circle cx="1045" cy="405" r="12"/>
+    <circle cx="1065" cy="510" r="12"/>
+    <circle cx="1065" cy="620" r="12"/>
+    <circle cx="655" cy="635" r="12"/>
+    <circle cx="800" cy="645" r="12"/>
+    <circle cx="945" cy="635" r="12"/>
+  </g>
+
+  <!-- 4. BURN CUT ZONE (Centre lower-middle: 2 large uncharged relief holes + red charged cut box) -->
+  <rect x="692" y="392" width="216" height="196" rx="18" fill="#7f1d1d" fill-opacity="0.28" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <!-- Two large uncharged relief holes -->
+  <circle cx="800" cy="458" r="22" fill="#090d16" stroke="#f87171" stroke-width="5"/>
+  <circle cx="800" cy="522" r="22" fill="#090d16" stroke="#f87171" stroke-width="5"/>
+  <!-- Charged cut holes around relief -->
+  <g fill="#ef4444" stroke="#450a0a" stroke-width="3">
+    <circle cx="745" cy="458" r="11"/>
+    <circle cx="855" cy="458" r="11"/>
+    <circle cx="745" cy="522" r="11"/>
+    <circle cx="855" cy="522" r="11"/>
+    <circle cx="800" cy="410" r="11"/>
+    <circle cx="800" cy="570" r="11"/>
+    <circle cx="718" cy="422" r="11"/>
+    <circle cx="882" cy="422" r="11"/>
+    <circle cx="718" cy="558" r="11"/>
+    <circle cx="882" cy="558" r="11"/>
+  </g>
+
+  <!-- 5. LIFTER HOLES (Blue bottom row along tunnel floor) -->
+  <g fill="#3b82f6" stroke="#172554" stroke-width="3">
+    <circle cx="388" cy="735" r="12"/>
+    <circle cx="480" cy="735" r="12"/>
+    <circle cx="572" cy="735" r="12"/>
+    <circle cx="664" cy="735" r="12"/>
+    <circle cx="755" cy="735" r="12"/>
+    <circle cx="845" cy="735" r="12"/>
+    <circle cx="936" cy="735" r="12"/>
+    <circle cx="1028" cy="735" r="12"/>
+    <circle cx="1120" cy="735" r="12"/>
+    <circle cx="1212" cy="735" r="12"/>
+  </g>
+  <line x1="365" y1="735" x2="1235" y2="735" stroke="#3b82f6" stroke-width="2" stroke-dasharray="10 8" opacity="0.5"/>
+
+  <!-- Floor line -->
+  <line x1="220" y1="764" x2="1380" y2="764" stroke="#94a3b8" stroke-width="4"/>
+  <rect x="16" y="16" width="1568" height="868" rx="14" fill="none" stroke="#334155" stroke-width="2"/>
+</svg>

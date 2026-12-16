@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Unlabelled side-elevation diagram of a 2-boom electro-hydraulic drill jumbo at the tunnel heading">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="jumboYellow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="steelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Tunnel side-section background -->
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+
+  <!-- Tunnel crown roof & rock face on left -->
+  <path d="M0,0 L1600,0 L1600,115 L230,115 L195,240 L170,480 L195,745 L0,745 Z"
+        fill="#334155" stroke="#64748b" stroke-width="4"/>
+  <!-- Rock face hatching -->
+  <path d="M185,115 L155,260 L135,500 L165,745" fill="none" stroke="#94a3b8" stroke-width="3" stroke-dasharray="14 10" opacity="0.5"/>
+
+  <!-- Tunnel invert floor -->
+  <rect x="0" y="745" width="1600" height="155" fill="#1e293b" stroke="#64748b" stroke-width="4"/>
+  <line x1="0" y1="745" x2="1600" y2="745" stroke="#94a3b8" stroke-width="4"/>
+
+  <!-- 1. FEED BEAM & ROCK DRILL (Front left, pressed toward rock face) -->
+  <g>
+    <!-- Drill rod & bit entering rock face -->
+    <line x1="145" y1="285" x2="365" y2="285" stroke="#e2e8f0" stroke-width="8"/>
+    <polygon points="145,274 122,285 145,296" fill="#38bdf8"/>
+    <!-- Feed beam rail -->
+    <rect x="260" y="268" width="335" height="34" rx="5" fill="url(#steelGrad)" stroke="#1e293b" stroke-width="3"/>
+    <!-- Hydraulic rock drill drifter carriage -->
+    <rect x="360" y="246" width="128" height="44" rx="7" fill="url(#jumboYellow)" stroke="#78350f" stroke-width="3"/>
+    <!-- Front stinger / centralizer -->
+    <rect x="242" y="258" width="24" height="54" rx="3" fill="#475569" stroke="#cbd5e1" stroke-width="2"/>
+  </g>
+
+  <!-- Second lower feed beam (background boom) -->
+  <g opacity="0.65">
+    <line x1="155" y1="455" x2="385" y2="455" stroke="#cbd5e1" stroke-width="6"/>
+    <rect x="290" y="442" width="290" height="26" rx="4" fill="#64748b" stroke="#1e293b" stroke-width="2"/>
+    <rect x="390" y="425" width="105" height="34" rx="6" fill="#d97706" stroke="#78350f" stroke-width="2"/>
+  </g>
+
+  <!-- 2. ARTICULATED HYDRAULIC BOOM -->
+  <g>
+    <!-- Main boom arm -->
+    <path d="M510,295 L790,468 L770,510 L488,332 Z" fill="url(#jumboYellow)" stroke="#78350f" stroke-width="3.5"/>
+    <!-- Hydraulic lift cylinder -->
+    <line x1="560" y1="362" x2="755" y2="548" stroke="#cbd5e1" stroke-width="14" stroke-linecap="round"/>
+    <line x1="560" y1="362" x2="665" y2="462" stroke="#334155" stroke-width="20" stroke-linecap="round"/>
+    <!-- Pivot joints -->
+    <circle cx="505" cy="312" r="18" fill="#475569" stroke="#e2e8f0" stroke-width="3"/>
+    <circle cx="780" cy="488" r="22" fill="#475569" stroke="#e2e8f0" stroke-width="3"/>
+  </g>
+
+  <!-- 3. FOPS/ROPS OPERATOR CANOPY -->
+  <g>
+    <!-- Canopy roof & pillars -->
+    <rect x="815" y="305" width="215" height="22" rx="6" fill="url(#jumboYellow)" stroke="#78350f" stroke-width="3"/>
+    <line x1="835" y1="327" x2="825" y2="510" stroke="#e2e8f0" stroke-width="10"/>
+    <line x1="1010" y1="327" x2="1018" y2="510" stroke="#e2e8f0" stroke-width="10"/>
+    <!-- Tinted operator glass & console -->
+    <rect x="836" y="330" width="172" height="176" fill="#38bdf8" fill-opacity="0.16" stroke="#7dd3fc" stroke-width="2"/>
+    <rect x="850" y="425" width="70" height="80" rx="6" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+    <!-- Dual joysticks -->
+    <line x1="872" y1="425" x2="866" y2="395" stroke="#f8fafc" stroke-width="5" stroke-linecap="round"/>
+    <line x1="896" y1="425" x2="902" y2="395" stroke="#f8fafc" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="866" cy="392" r="6" fill="#ef4444"/>
+    <circle cx="902" cy="392" r="6" fill="#ef4444"/>
+  </g>
+
+  <!-- MAIN CARRIER CHASSIS -->
+  <rect x="740" y="510" width="560" height="125" rx="14" fill="url(#jumboYellow)" stroke="#78350f" stroke-width="4"/>
+  <!-- Engine housing louvers -->
+  <rect x="1030" y="420" width="230" height="92" rx="10" fill="url(#jumboYellow)" stroke="#78350f" stroke-width="3.5"/>
+  <g stroke="#78350f" stroke-width="4">
+    <line x1="1055" y1="444" x2="1055" y2="492"/>
+    <line x1="1075" y1="444" x2="1075" y2="492"/>
+    <line x1="1095" y1="444" x2="1095" y2="492"/>
+    <line x1="1115" y1="444" x2="1115" y2="492"/>
+  </g>
+
+  <!-- 6. WATER & AIR UTILITY MANIFOLD (Blue water + green/cyan air gauges & valves) -->
+  <g>
+    <rect x="1048" y="528" width="132" height="86" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+    <!-- Pressure gauges -->
+    <circle cx="1080" cy="555" r="14" fill="#f8fafc" stroke="#0284c7" stroke-width="3"/>
+    <line x1="1080" y1="555" x2="1088" y2="546" stroke="#dc2626" stroke-width="2.5"/>
+    <circle cx="1118" cy="555" r="14" fill="#f8fafc" stroke="#10b981" stroke-width="3"/>
+    <line x1="1118" y1="555" x2="1126" y2="550" stroke="#0f766e" stroke-width="2.5"/>
+    <circle cx="1156" cy="555" r="14" fill="#f8fafc" stroke="#f59e0b" stroke-width="3"/>
+    <line x1="1156" y1="555" x2="1162" y2="545" stroke="#b45309" stroke-width="2.5"/>
+    <!-- Supply hoses trailing to rear -->
+    <path d="M1080,584 L1080,606 L1490,722" fill="none" stroke="#38bdf8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M1118,584 L1118,614 L1510,736" fill="none" stroke="#34d399" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- 5. 1000 V POWER CABLE REEL (Rear drum + orange HV trailing cable) -->
+  <g>
+    <circle cx="1272" cy="585" r="68" fill="#334155" stroke="#cbd5e1" stroke-width="5"/>
+    <circle cx="1272" cy="585" r="48" fill="none" stroke="#f97316" stroke-width="14" stroke-dasharray="18 5"/>
+    <circle cx="1272" cy="585" r="20" fill="#94a3b8" stroke="#1e293b" stroke-width="3"/>
+    <!-- Trailing HV cable along invert -->
+    <path d="M1288,652 C1330,720 1420,738 1565,738" fill="none" stroke="#f97316" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <!-- HEAVY PNEUMATIC TYRES (Front & Rear) -->
+  <g>
+    <circle cx="945" cy="672" r="70" fill="#0f172a" stroke="#475569" stroke-width="14"/>
+    <circle cx="945" cy="672" r="34" fill="#f59e0b" stroke="#78350f" stroke-width="4"/>
+    <circle cx="1175" cy="672" r="70" fill="#0f172a" stroke="#475569" stroke-width="14"/>
+    <circle cx="1175" cy="672" r="34" fill="#f59e0b" stroke="#78350f" stroke-width="4"/>
+  </g>
+
+  <!-- 4. STABILISER JACKS / OUTRIGGERS (Deployed down onto invert floor) -->
+  <g>
+    <!-- Front jack -->
+    <rect x="810" y="618" width="40" height="72" rx="4" fill="#64748b" stroke="#e2e8f0" stroke-width="3"/>
+    <rect x="820" y="690" width="20" height="44" fill="#cbd5e1"/>
+    <rect x="795" y="730" width="70" height="16" rx="3" fill="#f59e0b" stroke="#78350f" stroke-width="3"/>
+    <!-- Rear jack -->
+    <rect x="1265" y="655" width="34" height="50" rx="4" fill="#64748b" stroke="#e2e8f0" stroke-width="2.5"/>
+    <rect x="1273" y="705" width="18" height="28" fill="#cbd5e1"/>
+    <rect x="1252" y="730" width="60" height="16" rx="3" fill="#f59e0b" stroke="#78350f" stroke-width="3"/>
+  </g>
+
+  <!-- Subtle architectural border frame -->
+  <rect x="16" y="16" width="1568" height="868" rx="14" fill="none" stroke="#334155" stroke-width="2"/>
+</svg>

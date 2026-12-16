@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Unlabelled NATM horseshoe tunnel cross-section cutaway diagram">
+  <defs>
+    <linearGradient id="rockBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="55%" stop-color="#273449"/>
+      <stop offset="100%" stop-color="#1a2433"/>
+    </linearGradient>
+    <linearGradient id="tunnelDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b111b"/>
+      <stop offset="70%" stop-color="#111a28"/>
+      <stop offset="100%" stop-color="#1d2838"/>
+    </linearGradient>
+    <linearGradient id="shotcreteGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="ductGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="55%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </linearGradient>
+    <pattern id="rockHatch" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+      <line x1="0" y1="0" x2="0" y2="48" stroke="#334155" stroke-width="2" stroke-opacity="0.55"/>
+      <line x1="24" y1="0" x2="24" y2="48" stroke="#475569" stroke-width="1" stroke-opacity="0.4"/>
+    </pattern>
+    <pattern id="concreteDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="7" r="1.4" fill="#475569" opacity="0.5"/>
+      <circle cx="17" cy="14" r="1.2" fill="#334155" opacity="0.45"/>
+      <circle cx="11" cy="21" r="1.1" fill="#64748b" opacity="0.4"/>
+    </pattern>
+  </defs>
+
+  <!-- Rock mass background -->
+  <rect width="1600" height="900" fill="url(#rockBg)"/>
+  <rect width="1600" height="900" fill="url(#rockHatch)"/>
+
+  <!-- Subtle rock strata joint lines -->
+  <g stroke="#3f516b" stroke-width="2" fill="none" opacity="0.45">
+    <path d="M0,150 Q400,120 800,145 T1600,130"/>
+    <path d="M0,330 Q350,360 760,315 T1600,340"/>
+    <path d="M0,560 Q450,530 920,575 T1600,545"/>
+    <path d="M0,790 Q520,820 1050,785 T1600,810"/>
+  </g>
+
+  <!-- Outer excavated rock profile -->
+  <path d="M270,790 L235,515 C225,215 470,68 800,68 C1130,68 1375,215 1365,515 L1330,790 Z"
+        fill="#475569" stroke="#64748b" stroke-width="6"/>
+
+  <!-- Primary shotcrete lining shell (distinct bright concrete arch) -->
+  <path d="M310,775 L282,515 C275,252 495,112 800,112 C1105,112 1325,252 1318,515 L1290,775 Z"
+        fill="url(#shotcreteGrad)" stroke="#e2e8f0" stroke-width="4"/>
+  <path d="M310,775 L282,515 C275,252 495,112 800,112 C1105,112 1325,252 1318,515 L1290,775 Z"
+        fill="url(#concreteDots)"/>
+
+  <!-- Inner steel lattice girder / rib contour line -->
+  <path d="M342,765 L318,515 C312,285 516,150 800,150 C1084,150 1288,285 1282,515 L1258,765 Z"
+        fill="url(#tunnelDark)" stroke="#94a3b8" stroke-width="5"/>
+
+  <!-- Tunnel receding depth rings (perspective interior) -->
+  <g fill="none" stroke="#1e293b" stroke-width="3" opacity="0.85">
+    <path d="M450,740 L432,535 C428,358 585,255 800,255 C1015,255 1172,358 1168,535 L1150,740"/>
+    <path d="M555,720 L542,555 C539,422 650,348 800,348 C950,348 1061,422 1058,555 L1045,720"/>
+    <path d="M645,705 L638,578 C636,482 708,430 800,430 C892,430 964,482 962,578 L955,705"/>
+  </g>
+  <!-- Distant lit heading face -->
+  <path d="M685,695 L680,588 C678,512 732,472 800,472 C868,472 922,512 920,588 L915,695 Z"
+        fill="#1e293b" stroke="#475569" stroke-width="2"/>
+
+  <!-- Radial Rock Bolts piercing through shotcrete into rock mass -->
+  <g stroke="#f59e0b" stroke-width="7" stroke-linecap="round">
+    <!-- Left & Upper-left bolts (prominent for pin 4) -->
+    <line x1="295" y1="435" x2="128" y2="395"/>
+    <line x1="358" y1="305" x2="208" y2="215"/>
+    <line x1="472" y1="205" x2="368" y2="85"/>
+    <line x1="628" y1="145" x2="578" y2="22"/>
+    <!-- Crown & Right bolts -->
+    <line x1="800" y1="128" x2="800" y2="18"/>
+    <line x1="972" y1="145" x2="1022" y2="22"/>
+    <line x1="1128" y1="205" x2="1232" y2="85"/>
+    <line x1="1242" y1="305" x2="1392" y2="215"/>
+    <line x1="1305" y1="435" x2="1472" y2="395"/>
+  </g>
+  <!-- Bolt faceplates -->
+  <g fill="#fbbf24" stroke="#78350f" stroke-width="2.5">
+    <rect x="285" y="421" width="22" height="28" rx="3" transform="rotate(14 296 435)"/>
+    <rect x="348" y="291" width="22" height="28" rx="3" transform="rotate(31 359 305)"/>
+    <rect x="462" y="191" width="22" height="28" rx="3" transform="rotate(50 473 205)"/>
+    <rect x="618" y="131" width="22" height="28" rx="3" transform="rotate(68 629 145)"/>
+    <rect x="786" y="118" width="28" height="20" rx="3"/>
+    <rect x="962" y="131" width="22" height="28" rx="3" transform="rotate(-68 973 145)"/>
+    <rect x="1118" y="191" width="22" height="28" rx="3" transform="rotate(-50 1129 205)"/>
+    <rect x="1232" y="291" width="22" height="28" rx="3" transform="rotate(-31 1243 305)"/>
+    <rect x="1295" y="421" width="22" height="28" rx="3" transform="rotate(-14 1306 435)"/>
+  </g>
+
+  <!-- Springline dashed survey reference line -->
+  <line x1="190" y1="505" x2="325" y2="505" stroke="#38bdf8" stroke-width="3" stroke-dasharray="10 8"/>
+  <line x1="1275" y1="505" x2="1410" y2="505" stroke="#38bdf8" stroke-width="3" stroke-dasharray="10 8"/>
+
+  <!-- Forced Ventilation Duct hanging in upper-right arch -->
+  <g>
+    <!-- Suspension chains -->
+    <line x1="1065" y1="168" x2="1065" y2="210" stroke="#cbd5e1" stroke-width="4"/>
+    <line x1="1135" y1="195" x2="1135" y2="225" stroke="#cbd5e1" stroke-width="4"/>
+    <!-- Receding duct body -->
+    <path d="M1115,215 L915,490 L862,482 L1035,235 Z" fill="#ca8a04" opacity="0.88"/>
+    <!-- Front circular mouth of duct -->
+    <ellipse cx="1090" cy="242" rx="68" ry="62" fill="url(#ductGrad)" stroke="#fef08a" stroke-width="4"/>
+    <ellipse cx="1090" cy="242" rx="50" ry="45" fill="#422006" stroke="#facc15" stroke-width="3"/>
+    <!-- Rib rings -->
+    <ellipse cx="1055" cy="292" rx="54" ry="46" fill="none" stroke="#fef08a" stroke-width="2.5" opacity="0.65"/>
+  </g>
+
+  <!-- Concrete Invert Floor Slab & Drainage Gutter -->
+  <path d="M270,790 L318,745 L1282,745 L1330,790 L1330,865 L270,865 Z"
+        fill="#64748b" stroke="#cbd5e1" stroke-width="4"/>
+  <!-- Perspective roadway on invert -->
+  <polygon points="342,765 685,695 915,695 1258,765" fill="#475569" stroke="#94a3b8" stroke-width="3"/>
+  <!-- Side drainage trench -->
+  <polygon points="348,765 685,695 702,695 385,765" fill="#0f766e" opacity="0.7"/>
+  <!-- Centre haulage track guides -->
+  <line x1="650" y1="765" x2="762" y2="695" stroke="#cbd5e1" stroke-width="3" opacity="0.7"/>
+  <line x1="950" y1="765" x2="838" y2="695" stroke="#cbd5e1" stroke-width="3" opacity="0.7"/>
+
+  <!-- Subtle architectural border frame -->
+  <rect x="16" y="16" width="1568" height="868" rx="14" fill="none" stroke="#475569" stroke-width="2" opacity="0.5"/>
+</svg>
